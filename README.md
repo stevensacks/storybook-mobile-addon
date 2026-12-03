@@ -1,5 +1,7 @@
 # 📱storybook-mobile-addon
 
+[![npm version](https://img.shields.io/npm/v/storybook-mobile-addon)](https://www.npmjs.com/package/storybook-mobile-addon) [![npm downloads](https://img.shields.io/npm/dm/storybook-mobile-addon)](https://www.npmjs.com/package/storybook-mobile-addon) [![license](https://img.shields.io/npm/l/storybook-mobile-addon)](https://github.com/stevensacks/storybook-mobile-addon/blob/main/LICENSE)
+
 This addon offers suggestions on how you can improve the HTML, CSS and UX of your components to be more mobile-friendly.
 
 <a href="https://storybook-mobile.netlify.app/?path=/story/signup-form--default" alt="screenshot of storybook-mobile addon">
@@ -10,12 +12,7 @@ This addon offers suggestions on how you can improve the HTML, CSS and UX of you
 
 ## Versions
 
-- 10.x.x is for Storybook `>=10.0.0`
-- 4.x.x is for Storybook `>=9.0.0`
-- 3.1.x is for Storybook `>=8.2.0`
-- 3.0.x is for Storybook `>=8.0.0`
-- 2.x is for Storybook `>=7.0.0`
-
+The major version of this addon matches the major version of Storybook: use 11.x with Storybook 11, 10.x with Storybook 10, and so on.
 
 ## Quick Start
 
