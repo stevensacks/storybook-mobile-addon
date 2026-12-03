@@ -1,3 +1,15 @@
+# v11.0.1 (Thu Dec 03 2026)
+
+#### 🐛 Bug Fix
+
+- docs: add badges and simplify version info in README [#13](https://github.com/stevensacks/storybook-mobile-addon/pull/13) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v11.0.0 (Thu Dec 03 2026)
 
 #### 💥 Breaking Change
