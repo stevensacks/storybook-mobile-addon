@@ -1,3 +1,21 @@
+# v11.0.0 (Thu Dec 03 2026)
+
+#### 💥 Breaking Change
+
+- feat!: migrate to Storybook 11 support and addon-kit compliance [#8](https://github.com/stevensacks/storybook-mobile-addon/pull/8) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🐛 Bug Fix
+
+- chore: depend on stable Storybook 11 [#11](https://github.com/stevensacks/storybook-mobile-addon/pull/11) ([@stevensacks](https://github.com/stevensacks))
+- chore: update to Storybook 11 beta [#10](https://github.com/stevensacks/storybook-mobile-addon/pull/10) ([@stevensacks](https://github.com/stevensacks))
+- fix: share one stylesheet walk across active/height/backgroundImg hint analyses [#9](https://github.com/stevensacks/storybook-mobile-addon/pull/9) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v10.0.2 (Mon Jun 22 2026)
 
 #### 🐛 Bug Fix
